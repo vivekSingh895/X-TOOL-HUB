@@ -1,0 +1,10 @@
+/* small additions on top of the original styles: header buttons + real logos */
+.header-tools-wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+#headerTools{display:flex;gap:8px;}
+.hbtn,.lang-select{font:600 13px 'Inter',system-ui,sans-serif;color:#fff;background:#141414;border:1px solid rgba(255,122,26,.5);border-radius:999px;padding:8px 13px;cursor:pointer;white-space:nowrap;}
+.hbtn.solid{background:#ff7a1a;border-color:#ff7a1a;color:#0a0a0a;}
+.lang-select{padding:7px 8px;}
+.site-logo{position:relative;}
+.site-logo.has-logo{background:#fff !important;}
+.site-logo img.real-logo{position:absolute;inset:0;width:100%;height:100%;padding:6px;background:#fff;object-fit:contain;box-sizing:border-box;}
+@media (max-width:560px){ .site-header-inner{flex-wrap:wrap;padding:12px 16px;} .site-header .back-link{font-size:13px;padding:7px 11px;} }
